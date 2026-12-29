@@ -1,5 +1,8 @@
 <p align="center">
-  <img width="100%" src="assets/starlit-campus.webp" alt="DmQ · 樱花与星光下的校园，和一只来送信的垂耳兔">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/starlit-campus.svg">
+    <img width="100%" src="assets/starlit-campus.webp" alt="DmQ · 樱花与星光下的校园，和一只来送信的垂耳兔">
+  </picture>
 </p>
 
 <p align="center">
