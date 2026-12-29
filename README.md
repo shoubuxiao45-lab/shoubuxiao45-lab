@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/shoubuxiao45-lab/TLYZ-3D"><img width="49%" src="assets/campus.webp" alt="三维校园 · 到铜陵一中逛逛辅礽图书馆的红砖拱廊"></a>
+  <a href="CAMPUS.md"><img width="49%" src="assets/campus.webp" alt="三维校园 · 翻开铜陵一中、安大龙河和安大磬苑的漫游图册"></a>
   <a href="https://shoubuxiao45-lab.github.io/first-pr-finder/"><img width="49%" src="assets/first-pr.webp" alt="开源寻路 · 用 First PR Finder 找到适合第一次贡献的 Issue"></a><br>
   <a href="https://github.com/shoubuxiao45-lab/mahoyo-voice-chat"><img width="49%" src="assets/voice.webp" alt="语音工坊 · 在本地用中文和日语聊天"></a>
   <a href="https://shoubuxiao45-lab.github.io/monogatari-quiz-web/"><img width="49%" src="assets/story.webp" alt="物语问答 · 在线挑战一轮 30 道冷知识题"></a>
@@ -24,7 +24,7 @@
 
 <p align="center">
   <strong>下一站，想去哪儿？</strong><br>
-  <a href="https://github.com/shoubuxiao45-lab/AHU-Longhe-3D">安大龙河</a>  ·  <a href="https://github.com/shoubuxiao45-lab/AHU-Qingyuan-3D">安大磬苑</a>  ·  <a href="https://github.com/shoubuxiao45-lab/snowfall-nocturne">雪夜回响</a>
+  <a href="https://github.com/shoubuxiao45-lab/TLYZ-3D">铜陵一中</a>  ·  <a href="https://github.com/shoubuxiao45-lab/AHU-Longhe-3D">安大龙河</a>  ·  <a href="https://github.com/shoubuxiao45-lab/AHU-Qingyuan-3D">安大磬苑</a>
 </p>
 
 <details>
@@ -36,7 +36,7 @@
 
 这些校园是我用 Blender 和 Python 搭的。想看看一栋楼怎么建起来？可以先翻翻 [建筑参数](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/data/buildings)，再看看 [生成场景的脚本](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/scripts)。
 
-还想再玩一会儿？这里有 [另一套物语系列检定](https://shoubuxiao45-lab.github.io/Monogatari-Series-Trivia/)。想试试开源贡献，也可以翻翻 [我整理的认领清单](https://github.com/shoubuxiao45-lab/first-pr-finder#认领前检查)。
+还想再玩一会儿？去看看 [雪夜回响](https://github.com/shoubuxiao45-lab/snowfall-nocturne)，或者挑战 [另一套物语系列检定](https://shoubuxiao45-lab.github.io/Monogatari-Series-Trivia/)。想试试开源贡献，也可以翻翻 [我整理的认领清单](https://github.com/shoubuxiao45-lab/first-pr-finder#认领前检查)。
 
 谢谢你来散步，回去的路上也要记得抬头看星星呀。
 
