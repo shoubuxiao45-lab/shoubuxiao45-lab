@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://github.com/shoubuxiao45-lab"><img width="78%" src="assets/campus.webp" alt="三维校园 · 点击明信片回到 DmQ 的主页"></a>
+  <a href="https://github.com/shoubuxiao45-lab"><img width="86%" src="assets/campus-map.webp" alt="三维校园 · 点击黑猫手中的地图回到 DmQ 的主页"></a>
 </p>
 
 <p align="center">
-  <strong>小兔的散步图册</strong><br>
+  <strong>DmQ 的三维校园图册</strong><br>
   <a href="#铜陵一中">红砖拱廊</a>　·　<a href="#安大龙河">鹅池倒影</a>　·　<a href="#安大磬苑">弧形百叶</a>
 </p>
 
-把三座校园装进浏览器以后，我挑了三个地方，想陪你慢慢走一遍。下面的图都截自我的三维项目，点开就能看大图。
+从铜陵一中的拱廊出发，在龙河的鹅池边歇脚，最后登上磬苑文典阁的台阶。下面三张图都截自我的三维项目，点开就能看大图。
 
 ## 铜陵一中
 
@@ -38,6 +38,6 @@
 三维场景由我用 Blender、Python 和 Three.js 制作，部分细节依据公开资料估算，仅供欣赏和建模交流。地理数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。更多数据来源、署名与许可见 [铜陵一中](https://github.com/shoubuxiao45-lab/TLYZ-3D)、[龙河](https://github.com/shoubuxiao45-lab/AHU-Longhe-3D) 和 [磬苑](https://github.com/shoubuxiao45-lab/AHU-Qingyuan-3D) 的项目说明。
 
 <p align="center">
-  <a href="https://github.com/shoubuxiao45-lab"><img width="85%" src="assets/moon-letter.svg" alt="带翅膀的信封"></a><br>
-  <a href="https://github.com/shoubuxiao45-lab">带着小兔回到星空下</a>
+  <a href="https://github.com/shoubuxiao45-lab"><img width="85%" src="assets/paper-trail.svg" alt="纸飞机和猫爪印"></a><br>
+  <a href="https://github.com/shoubuxiao45-lab">回到 DmQ 的主页</a>
 </p>
