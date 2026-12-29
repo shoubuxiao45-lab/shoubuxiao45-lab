@@ -1,0 +1,38 @@
+<p align="center">
+  <img width="100%" src="assets/starlit-campus.webp" alt="DmQ · 樱花与星光下的校园，和一只来送信的垂耳兔">
+</p>
+
+<p align="center">
+  <strong>你好呀，我是 DmQ  ✦</strong><br>
+  我用 Blender 和 Python 搭了三座可以散步的校园。<br>
+  选一张小兔的明信片，去逛逛吧！
+</p>
+
+<p align="center">
+  <a href="https://github.com/shoubuxiao45-lab/TLYZ-3D"><img width="49%" src="assets/campus.webp" alt="三维校园 · 到铜陵一中逛逛辅礽图书馆的红砖拱廊"></a>
+  <a href="https://shoubuxiao45-lab.github.io/first-pr-finder/"><img width="49%" src="assets/first-pr.webp" alt="开源寻路 · 用 First PR Finder 找到适合第一次贡献的 Issue"></a><br>
+  <a href="https://github.com/shoubuxiao45-lab/mahoyo-voice-chat"><img width="49%" src="assets/voice.webp" alt="语音工坊 · 在本地用中文和日语聊天"></a>
+  <a href="https://shoubuxiao45-lab.github.io/monogatari-quiz-web/"><img width="49%" src="assets/story.webp" alt="物语问答 · 在线挑战一轮 30 道冷知识题"></a>
+</p>
+
+<p align="center">
+  <img width="92%" src="assets/moon-letter.svg" alt="">
+</p>
+
+<p align="center">
+  <strong>下一站，想去哪儿？</strong><br>
+  <a href="https://github.com/shoubuxiao45-lab/AHU-Longhe-3D">龙河的逸夫图书馆</a>　·　<a href="https://github.com/shoubuxiao45-lab/AHU-Qingyuan-3D">磬苑的文典阁</a>　·　<a href="https://github.com/shoubuxiao45-lab/snowfall-nocturne">雪夜回响</a>
+</p>
+
+<details>
+<summary>✧ 拆开小兔的信</summary>
+
+<br>
+
+如果你也想做一座可以重游的校园，可以从 [一栋楼的参数](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/data/buildings) 看起，再看看 [生成场景的脚本](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/scripts)。
+
+还想再玩一会儿？这里有 [另一套物语系列检定](https://shoubuxiao45-lab.github.io/Monogatari-Series-Trivia/)。想试试开源贡献，也可以翻翻 [我整理的认领清单](https://github.com/shoubuxiao45-lab/first-pr-finder#认领前检查)。
+
+谢谢你来散步，回去的路上也要记得抬头看星星呀。
+
+</details>
