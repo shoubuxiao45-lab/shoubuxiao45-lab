@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="68" viewBox="0 0 1040 68" role="img" aria-label="纸飞机飞过校园">
+  <defs>
+    <linearGradient id="path" gradientUnits="userSpaceOnUse" x1="40" x2="990">
+      <stop stop-color="#4897cf" stop-opacity="0"/><stop offset=".3" stop-color="#4489ca"/><stop offset=".5" stop-color="#2383ca"/><stop offset=".78" stop-color="#5aa4cf"/><stop offset="1" stop-color="#70bad3" stop-opacity="0"/>
+    </linearGradient>
+    <path id="star" d="M0-12 3-3 13 0 3 3 0 12-3 3-13 0-3-3Z" fill="#ffad32"/>
+    <g id="print" fill="#5491ca">
+      <ellipse cx="-8" cy="-4" rx="2.4" ry="3.5" transform="rotate(-28 -8 -4)"/>
+      <ellipse cx="-3" cy="-8" rx="2.4" ry="3.5" transform="rotate(-9 -3 -8)"/>
+      <ellipse cx="3" cy="-8" rx="2.4" ry="3.5" transform="rotate(9 3 -8)"/>
+      <ellipse cx="8" cy="-4" rx="2.4" ry="3.5" transform="rotate(28 8 -4)"/>
+      <path d="M-7 5Q-2-4 2-1Q12 8 5 9Q0 7-5 9Q-10 9-7 5"/>
+    </g>
+  </defs>
+  <path d="M18 40Q156 19 265 38C366 55 431 56 433 28C434 5 391 11 416 36Q440 56 494 36 M588 30Q673 13 787 34T1014 30" fill="none" stroke="url(#path)" stroke-width="2.7" stroke-dasharray="7 9" stroke-linecap="round"/>
+  <use href="#star" transform="translate(318 23) scale(.64)"/>
+  <use href="#star" transform="translate(468 15) scale(.45)"/>
+  <use href="#star" transform="translate(615 52) scale(.78)"/>
+  <use href="#star" transform="translate(815 18) scale(.47)"/>
+  <use href="#print" transform="translate(664 41) rotate(57) scale(.74)"/>
+  <use href="#print" transform="translate(692 50) rotate(86) scale(.67)"/>
+  <use href="#print" transform="translate(721 42) rotate(74) scale(.61)"/>
+  <g transform="translate(504 10)" stroke="#225f9d" stroke-linejoin="round" stroke-width="2">
+    <path d="M0 9 76 0 36 46 24 28 15 46 14 21Z" fill="#fff4d4"/>
+    <path d="m14 21 62-21-52 28-9 18Z" fill="#78b5ec"/>
+    <path d="m15 46 9-18 5 8Z" fill="#367ac4"/>
+    <path d="M24 28 76 0 36 46Z" fill="#ffb64e"/>
+  </g>
+</svg>

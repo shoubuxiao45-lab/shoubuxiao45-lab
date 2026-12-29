@@ -1,43 +1,43 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/starlit-campus.svg">
-    <img width="100%" src="assets/starlit-campus.webp" alt="DmQ · 樱花与星光下的校园，和一只来送信的垂耳兔">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/blue-hour.svg">
+    <img width="100%" src="assets/blue-hour.webp" alt="DmQ · 校园天台上，穿蓝色卫衣的男生和黑猫一起看纸飞机飞过晚霞">
   </picture>
 </p>
 
 <p align="center">
-  <strong>你好呀，我是 DmQ  ✦</strong><br>
-  我搭了三座能散步的 3D 校园。<br>
-  选一张小兔的明信片，去逛逛吧！
+  <strong>Hi，我是 DmQ</strong><br>
+  我把三座校园搬进了浏览器。<br>
+  我负责写代码，黑猫负责带路。
 </p>
 
 <p align="center">
-  <a href="CAMPUS.md"><img width="49%" src="assets/campus.webp" alt="三维校园 · 翻开铜陵一中、安大龙河和安大磬苑的漫游图册"></a>
-  <a href="https://shoubuxiao45-lab.github.io/first-pr-finder/"><img width="49%" src="assets/first-pr.webp" alt="开源寻路 · 用 First PR Finder 找到适合第一次贡献的 Issue"></a><br>
-  <a href="https://github.com/shoubuxiao45-lab/mahoyo-voice-chat"><img width="49%" src="assets/voice.webp" alt="语音工坊 · 在本地用中文和日语聊天"></a>
-  <a href="https://shoubuxiao45-lab.github.io/monogatari-quiz-web/"><img width="49%" src="assets/story.webp" alt="物语问答 · 在线挑战一轮 30 道冷知识题"></a>
+  <a href="CAMPUS.md"><img width="49%" src="assets/campus-map.webp" alt="三维校园 · 看铜陵一中、安大龙河和磬苑的三维实景"></a>
+  <a href="https://shoubuxiao45-lab.github.io/first-pr-finder/"><img width="49%" src="assets/issue-trail.webp" alt="开源寻路 · 用 First PR Finder 筛选适合第一次贡献的 Issue"></a><br>
+  <a href="https://github.com/shoubuxiao45-lab/mahoyo-voice-chat"><img width="49%" src="assets/radio-room.webp" alt="语音工坊 · 在本地用中文和日语聊天"></a>
+  <a href="https://shoubuxiao45-lab.github.io/monogatari-quiz-web/"><img width="49%" src="assets/story-desk.webp" alt="物语问答 · 在线挑战一轮 30 道冷知识题"></a>
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/moon-letter.svg" alt="一封长着翅膀的星星来信">
+  <img width="92%" src="assets/paper-trail.svg" alt="一架纸飞机和几枚猫爪印">
 </p>
 
 <p align="center">
-  <strong>下一站，想去哪儿？</strong><br>
+  <strong>选一座校园，进去走走</strong><br>
   <a href="https://github.com/shoubuxiao45-lab/TLYZ-3D">铜陵一中</a>  ·  <a href="https://github.com/shoubuxiao45-lab/AHU-Longhe-3D">安大龙河</a>  ·  <a href="https://github.com/shoubuxiao45-lab/AHU-Qingyuan-3D">安大磬苑</a>
 </p>
 
 <details>
-<summary>✧ 拆开小兔的信</summary>
+<summary>翻翻我的开发笔记</summary>
 
-<br>
+### 三维校园是怎么搭的？
 
-去铜陵一中，记得从辅礽图书馆的红砖拱廊下走一遍。到了安大，龙河有逸夫图书馆，磬苑有文典阁。
+拿铜陵一中的辅礽图书馆举个例子。我把尺寸、位置和朝向写进 [建筑参数](https://github.com/shoubuxiao45-lab/TLYZ-3D/blob/main/TLYZ-3D/data/buildings/fureng.json)，用 [Python 脚本](https://github.com/shoubuxiao45-lab/TLYZ-3D/blob/main/TLYZ-3D/scripts/fureng.py)生成楼体，在 Blender 里检查，再用 Three.js 做成能走进去的校园。[这里有从图纸到拱廊的过程](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/review/fureng)。
 
-这些校园是我用 Blender 和 Python 搭的。想看看一栋楼怎么建起来？可以先翻翻 [建筑参数](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/data/buildings)，再看看 [生成场景的脚本](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/scripts)。
+### 还有什么能玩？
 
-还想再玩一会儿？去看看 [雪夜回响](https://github.com/shoubuxiao45-lab/snowfall-nocturne)，或者挑战 [另一套物语系列检定](https://shoubuxiao45-lab.github.io/Monogatari-Series-Trivia/)。想试试开源贡献，也可以翻翻 [我整理的认领清单](https://github.com/shoubuxiao45-lab/first-pr-finder#认领前检查)。
-
-谢谢你来散步，回去的路上也要记得抬头看星星呀。
+- [雪夜回响](https://github.com/shoubuxiao45-lab/snowfall-nocturne) · 第一人称魔术冒险
+- [物语系列检定](https://shoubuxiao45-lab.github.io/Monogatari-Series-Trivia/) · 另一套 30 题挑战
+- [第一次提 PR](https://github.com/shoubuxiao45-lab/first-pr-finder/blob/main/docs/first-pr.md) · 从修好两处模型下载链接开始
 
 </details>
