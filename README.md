@@ -1,30 +1,14 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/blue-hour.svg">
-    <img width="100%" src="assets/blue-hour.webp" alt="DmQ · 校园天台上，穿蓝色卫衣的男生和黑猫一起看纸飞机飞过晚霞">
-  </picture>
+  <a href="CAMPUS.md"><picture><source media="(max-width: 767px)" srcset="assets/nocturne/whale-mobile.webp"><img width="98.5%" src="assets/nocturne/whale.webp" alt="DmQ · 我把三座校园搬进了浏览器。点击星空下的鲸鱼，漫游三维校园。"></picture></a><br>
+  <a href="https://github.com/mingqian-lab/mahoyo-cover"><picture><source media="(max-width: 767px)" srcset="assets/nocturne/guitar-mobile.webp"><img width="49%" src="assets/nocturne/guitar.webp" alt="魔夜翻唱 · 用自己的录音制作翻唱"></picture></a>
+  <a href="https://github.com/mingqian-lab/mahoyo-voice-chat"><picture><source media="(max-width: 767px)" srcset="assets/nocturne/voice-mobile.webp"><img width="49%" src="assets/nocturne/voice.webp" alt="魔夜对话 · 在本地用中文和日语聊天"></picture></a><br>
+  <a href="https://github.com/mingqian-lab/snowfall-nocturne"><picture><source media="(max-width: 767px)" srcset="assets/nocturne/witch-mobile.webp"><img width="49%" src="assets/nocturne/witch.webp" alt="雪夜回响 · 探索第一人称魔术冒险"></picture></a>
+  <a href="https://mingqian-lab.github.io/monogatari-quiz-web/"><picture><source media="(max-width: 767px)" srcset="assets/nocturne/quiz-mobile.webp"><img width="49%" src="assets/nocturne/quiz.webp" alt="物语问答 · 挑战 30 道物语系列冷知识题"></picture></a><br>
+  <a href="https://mingqian-lab.github.io/first-pr-finder/"><picture><source media="(max-width: 767px)" srcset="assets/nocturne/sword-mobile.webp"><img width="98.5%" src="assets/nocturne/sword.webp" alt="First PR Finder · 寻找第一个开源任务"></picture></a>
 </p>
 
 <p align="center">
-  <strong>Hi，我是 DmQ</strong><br>
-  我把三座校园搬进了浏览器。<br>
-  我负责写代码，<a href="https://mingqian-lab.github.io/TLYZ-3D/">黑猫负责带路</a>。
-</p>
-
-<p align="center">
-  <a href="CAMPUS.md"><img width="49%" src="assets/campus-map.webp" alt="三维校园 · 看铜陵一中、安大龙河和磬苑的三维实景"></a>
-  <a href="https://mingqian-lab.github.io/first-pr-finder/"><img width="49%" src="assets/issue-trail.webp" alt="开源寻路 · 用 First PR Finder 筛选适合第一次贡献的 Issue"></a><br>
-  <a href="https://github.com/mingqian-lab/mahoyo-voice-chat"><img width="49%" src="assets/radio-room.webp" alt="语音工坊 · 在本地用中文和日语聊天"></a>
-  <a href="https://mingqian-lab.github.io/monogatari-quiz-web/"><img width="49%" src="assets/story-desk.webp" alt="物语问答 · 在线挑战一轮 30 道冷知识题"></a>
-</p>
-
-<p align="center">
-  <img width="92%" src="assets/paper-trail.svg" alt="一架纸飞机和几枚猫爪印">
-</p>
-
-<p align="center">
-  <strong>选一座校园，进去走走</strong><br>
-  <a href="https://github.com/mingqian-lab/TLYZ-3D">铜陵一中</a>  ·  <a href="https://github.com/mingqian-lab/AHU-Longhe-3D">安大龙河</a>  ·  <a href="https://github.com/mingqian-lab/AHU-Qingyuan-3D">安大磬苑</a>
+  <a href="https://mingqian-lab.github.io/TLYZ-3D/">跟黑猫逛一中</a>　·　<a href="https://github.com/mingqian-lab/AHU-Longhe-3D">安大龙河</a>　·　<a href="https://github.com/mingqian-lab/AHU-Qingyuan-3D">安大磬苑</a>
 </p>
 
 <details>
@@ -32,11 +16,11 @@
 
 ### 三维校园是怎么搭的？
 
-拿铜陵一中的辅礽图书馆举个例子。我把尺寸、位置和朝向写进 [建筑参数](https://github.com/mingqian-lab/TLYZ-3D/blob/main/TLYZ-3D/data/buildings/fureng.json)，用 [Python 脚本](https://github.com/mingqian-lab/TLYZ-3D/blob/main/TLYZ-3D/scripts/fureng.py)生成楼体，在 Blender 里检查，再用 Three.js 做成能走进去的校园。[这里有从图纸到拱廊的过程](https://github.com/mingqian-lab/TLYZ-3D/tree/main/TLYZ-3D/review/fureng)。
+拿铜陵一中的辅礽图书馆举个例子。我把尺寸、位置和朝向写进 [建筑参数](https://github.com/mingqian-lab/TLYZ-3D/blob/main/TLYZ-3D/data/buildings/fureng.json)，用 [Python 脚本](https://github.com/mingqian-lab/TLYZ-3D/blob/main/TLYZ-3D/scripts/fureng.py) 生成楼体，在 Blender 里检查，再用 Three.js 做成能走进去的校园。[这里有从图纸到拱廊的过程](https://github.com/mingqian-lab/TLYZ-3D/tree/main/TLYZ-3D/review/fureng)。
 
 ### 还有什么能玩？
 
-- [雪夜回响](https://github.com/mingqian-lab/snowfall-nocturne) · 第一人称魔术冒险
+- [铜陵一中](https://github.com/mingqian-lab/TLYZ-3D) · 三维校园源码与离线版
 - [物语系列检定](https://mingqian-lab.github.io/Monogatari-Series-Trivia/) · 另一套 30 题挑战
 - [第一次提 PR](https://github.com/mingqian-lab/first-pr-finder/blob/main/docs/first-pr.md) · 从修好两处模型下载链接开始
 
