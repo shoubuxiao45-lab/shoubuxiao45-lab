@@ -15,6 +15,8 @@
 
 沿着左手边的红砖拱廊走，视线会跟着弧线转向辅礽图书馆的正门。再把镜头抬高一点，就能看见前场的两处下沉庭院。
 
+[跟着校猫逛图书馆](https://shoubuxiao45-lab.github.io/TLYZ-3D/)，切到傍晚，存一张自己的校园明信片。
+
 [下载离线漫游，约 35 MB](https://github.com/shoubuxiao45-lab/TLYZ-3D/releases/download/v1.1.0/Tongling.html) · [图书馆模型，GLB 约 19 MB](https://github.com/shoubuxiao45-lab/TLYZ-3D/releases/download/v1.1.0/furen.glb) · [看建模过程](https://github.com/shoubuxiao45-lab/TLYZ-3D/tree/main/TLYZ-3D/review/fureng)
 
 ## 安大龙河

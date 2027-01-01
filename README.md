@@ -8,7 +8,7 @@
 <p align="center">
   <strong>Hi，我是 DmQ</strong><br>
   我把三座校园搬进了浏览器。<br>
-  我负责写代码，黑猫负责带路。
+  我负责写代码，<a href="https://shoubuxiao45-lab.github.io/TLYZ-3D/">黑猫负责带路</a>。
 </p>
 
 <p align="center">
